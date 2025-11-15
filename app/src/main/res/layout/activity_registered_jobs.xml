@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- Registered Jobs Title -->
+    <TextView
+        android:id="@+id/registeredJobsTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="MY REGISTERED JOB"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="#000000"
+        android:gravity="center"
+        android:paddingBottom="24dp" />
+
+    <!-- List of Registered Jobs -->
+    <ListView
+        android:id="@+id/registeredJobsListView"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:textColor="@color/black"
+        android:divider="@android:color/darker_gray"
+        android:dividerHeight="0.5dp"
+        android:paddingBottom="16dp"/>
+
+</LinearLayout>
